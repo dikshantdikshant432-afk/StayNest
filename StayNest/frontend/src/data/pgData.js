@@ -1,0 +1,95 @@
+
+const pgData = [
+  {
+    id: 1,
+    name: "Urban Nest Premium PG",
+    location: "Sector 62, Noida",
+    city: "Noida",
+    price: 8500,
+    gender: "Girls",
+    roomType: "Double Sharing",
+    food: true,
+    rating: 4.8,
+    reviews: 124,
+    verified: true,
+    amenities: ["Wi-Fi", "AC", "Meals", "Laundry"],
+    image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900"
+  },
+  {
+    id: 2,
+    name: "Campus Comfort Living",
+    location: "Sector 15, Chandigarh",
+    city: "Chandigarh",
+    price: 7000,
+    gender: "Boys",
+    roomType: "Triple Sharing",
+    food: true,
+    rating: 4.6,
+    reviews: 89,
+    verified: true,
+    amenities: ["Wi-Fi", "Meals", "Security"],
+    image: "https://images.unsplash.com/photo-1615874694520-474822c8b7e6?w=900"
+  },
+  {
+    id: 3,
+    name: "Maple Residency",
+    location: "Electronic City, Bangalore",
+    city: "Bangalore",
+    price: 12000,
+    gender: "Girls",
+    roomType: "Single Room",
+    food: false,
+    rating: 4.9,
+    reviews: 210,
+    verified: true,
+    amenities: ["Wi-Fi", "AC", "Gym"],
+    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
+  },
+  {
+    id: 4,
+    name: "Student Square PG",
+    location: "Laxmi Nagar, Delhi",
+    city: "Delhi",
+    price: 6500,
+    gender: "Boys",
+    roomType: "Double Sharing",
+    food: true,
+    rating: 4.5,
+    reviews: 76,
+    verified: true,
+    amenities: ["Wi-Fi", "Meals", "Security"],
+    image: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=900"
+  },
+  {
+    id: 5,
+    name: "Olive Student Living",
+    location: "University Road, Pune",
+    city: "Pune",
+    price: 9500,
+    gender: "Co-ed",
+    roomType: "Double Sharing",
+    food: false,
+    rating: 4.7,
+    reviews: 145,
+    verified: true,
+    amenities: ["Wi-Fi", "AC", "Laundry"],
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
+  },
+  {
+    id: 6,
+    name: "HomeAway Residency",
+    location: "Hauz Khas, Delhi",
+    city: "Delhi",
+    price: 11000,
+    gender: "Girls",
+    roomType: "Single Room",
+    food: true,
+    rating: 4.8,
+    reviews: 98,
+    verified: true,
+    amenities: ["Wi-Fi", "Meals", "AC"],
+    image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900"
+  }
+];
+
+export default pgData;
